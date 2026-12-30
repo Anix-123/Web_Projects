@@ -21,17 +21,17 @@ site_global/
 
 ### Lancer le projet
 
-Avec Docker :
+Avec Docker (le serveur PHP écoute sur le port 10000 dans le conteneur) :
 
 ```bash
 docker build -t web-projects site_global
-docker run --rm -p 8080:80 web-projects
+docker run --rm -p 8080:10000 web-projects
 ```
 
 Ouvrir ensuite http://localhost:8080.
 
 Démo en ligne : https://web-projects-psi-nine.vercel.app
 
-## Licence
+## License
 
 MIT — voir [LICENSE](LICENSE).
