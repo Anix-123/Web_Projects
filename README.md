@@ -1,5 +1,10 @@
 # Web_Projects
 
+[![Technologies : PHP, Docker](https://img.shields.io/badge/tech-PHP%20%7C%20Docker-blue)](#)
+[![Licence : MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Site en ligne](https://img.shields.io/badge/site-en%20ligne-2ea44f)](https://web-projects-psi-nine.vercel.app)
+[![Dernier commit](https://img.shields.io/github/last-commit/Anix-123/Web_Projects?label=mise%20%C3%A0%20jour)](https://github.com/Anix-123/Web_Projects/commits/main)
+
 Projets web en PHP, réunis dans un seul dépôt.
 
 ## Projet : site_global
